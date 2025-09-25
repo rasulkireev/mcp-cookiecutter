@@ -1,0 +1,15 @@
+[project]
+name = "{{ cookiecutter.project_slug }}"
+version = "0.0.1"
+authors = []
+description = ""
+readme = "README.md"
+
+requires-python = ">=3.13"
+dependencies = [
+    "fastmcp>=2.12.2",
+    "logfire>=4.3.6",
+    "python-dotenv>=1.1.1",
+    "structlog>=25.4.0",
+    "uvicorn[standard]>=0.35.0",
+]
